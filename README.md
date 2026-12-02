@@ -72,14 +72,14 @@ I speak **Arabic, French and English**, and I'm **open to internships** and inte
 
 <br/>
 
-<a href="https://github.com/MohamedG92/EasyNotes92"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=EasyNotes92&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/EasyNotes92-macOS"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=EasyNotes92-macOS&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/StockFlow"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=StockFlow&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/Log_analyzer"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=Log_analyzer&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/Projet_Gestion_academique"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=Projet_Gestion_academique&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/gestion-etudiants"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=gestion-etudiants&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/Portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=Portfolio&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
-<a href="https://github.com/MohamedG92/Restaurant_Sushi"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=MohamedG92&repo=Restaurant_Sushi&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/EasyNotes92"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=EasyNotes92&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/EasyNotes92-macOS"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=EasyNotes92-macOS&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/StockFlow"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=StockFlow&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/Log_analyzer"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=Log_analyzer&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/Projet_Gestion_academique"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=Projet_Gestion_academique&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/gestion-etudiants"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=gestion-etudiants&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/Portfolio"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=Portfolio&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
+<a href="https://github.com/MohamedG92/Restaurant_Sushi"><img width="49%" src="https://readme-stats-gamma-ten.vercel.app/api/pin/?username=MohamedG92&repo=Restaurant_Sushi&hide_border=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&description_lines_count=2" /></a>
 
 <br/><br/>
 </div>
@@ -90,12 +90,12 @@ I speak **Arabic, French and English**, and I'm **open to internships** and inte
 <div align="center">
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=MohamedG92&show_icons=true&hide_border=true&count_private=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&ring_color=a855f7" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedG92&layout=compact&hide_border=true&langs_count=6&bg_color=13071f&title_color=c084fc&text_color=e9d5ff" />
+<img height="170" src="https://readme-stats-gamma-ten.vercel.app/api?username=MohamedG92&show_icons=true&hide_border=true&count_private=true&bg_color=13071f&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&ring_color=a855f7" />
+<img height="170" src="https://readme-stats-gamma-ten.vercel.app/api/top-langs/?username=MohamedG92&layout=compact&hide_border=true&langs_count=6&bg_color=13071f&title_color=c084fc&text_color=e9d5ff" />
 
 <img width="85%" src="https://streak-stats.demolab.com/?user=MohamedG92&hide_border=true&background=13071f&ring=a855f7&fire=c084fc&currStreakNum=f3e8ff&currStreakLabel=c084fc&sideNums=e9d5ff&sideLabels=c084fc&dates=a78bfa&stroke=3b0764" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedG92&bg_color=13071f&color=e9d5ff&line=a855f7&point=f3e8ff&area=true&area_color=7e22ce&hide_border=true&title_color=c084fc" />
+<img width="100%" src="https://readme-activity-graph-chi.vercel.app/graph?username=MohamedG92&bg_color=13071f&color=e9d5ff&line=a855f7&point=f3e8ff&area=true&area_color=7e22ce&hide_border=true&title_color=c084fc" />
 
 <!-- snake: generated every day by .github/workflows/snake.yml -->
 <picture>
@@ -110,6 +110,7 @@ I speak **Arabic, French and English**, and I'm **open to internships** and inte
 
 <a href="https://github.com/MohamedG92"><img src="https://img.shields.io/badge/GitHub-MohamedG92-a855f7?style=for-the-badge&logo=github&logoColor=white&labelColor=1e0b33" /></a>
 <a href="https://iraqimohamed.vercel.app"><img src="https://img.shields.io/badge/Portfolio-iraqimohamed.vercel.app-c084fc?style=for-the-badge&logo=vercel&logoColor=white&labelColor=1e0b33" /></a>
+<a href="https://www.iraqimohamed92.com"><img src="https://img.shields.io/badge/Website-iraqimohamed92.com-9333ea?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1e0b33" /></a>
 <img src="https://img.shields.io/badge/Based%20in-Morocco-7e22ce?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1e0b33" />
 
 <sub>✨ thanks for stopping by ✨</sub>
